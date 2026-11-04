@@ -150,7 +150,7 @@
     // 3. A4_Tetris.png 스타일: 내부 선을 없애고 전체 형태의 외곽선만 연결하여 그리는 로직
     function drawShape(context, grid, startX, startY) {
         // 먼저 블록 내부를 흰색으로 채워 배경색과 구분
-        context.fillStyle = '#ffffff';
+        context.fillStyle = '#FEF5C1';
         for (let r = 0; r < grid.length; r++) {
             for (let c = 0; c < grid[r].length; c++) {
                 if (grid[r][c] !== 0) {
